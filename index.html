@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas Dorado Avanzado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestor de Tareas ✨</h1>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Escribe una nueva tarea...">
+            <select id="prioritySelect">
+                <option value="Alta">Alta 🔴</option>
+                <option value="Media">Media 🟡</option>
+                <option value="Baja">Baja 🟢</option>
+            </select>
+            <input type="text" id="tagInput" placeholder="Etiqueta (opcional)">
+            <button id="addTaskBtn">Agregar</button>
+        </div>
+
+        <div class="task-filters">
+            <button class="filter-btn" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pending">Pendientes</button>
+            <button class="filter-btn" data-filter="completed">Completadas</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div class="task-actions">
+            <button id="completeAllBtn">Marcar Todas Completadas</button>
+            <button id="deleteAllBtn">Eliminar Todas</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
